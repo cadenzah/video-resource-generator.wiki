@@ -1,4 +1,3 @@
-# Branch, Commit, Merge Rule
 이 문서에서는 저장소에서 Branch를 유지하는 규칙, 각 Branch에서 Commit시 메시지 작성 규칙, 각 상위 단계 Branch로 Merge할 때의 규칙 등을 설명합니다.
 
 ## Branch Management Strategy
